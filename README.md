@@ -1,5 +1,5 @@
 🎰 DecentralizedLottery.sol: ¡Mi Lotería Criptográfica!
-¡Hey! Soy yo, el/la creador/a de esta maravilla descentralizada. ¿Recuerdas cuando me preguntaba cómo diablos generar un número verdaderamente aleatorio en la blockchain? ¡Pues lo resolví! Este contrato es la prueba de que se puede crear una lotería justa, transparente y sin trampas gracias a la magia de Chainlink.
+¡Hey! Soy yo, la creadora de esta maravilla descentralizada. ¿Recuerdas cuando me preguntaba cómo diablos generar un número verdaderamente aleatorio en la blockchain? ¡Pues lo resolví! Este contrato es la prueba de que se puede crear una lotería justa, transparente y sin trampas gracias a la magia de Chainlink.
 
 🧠 Conceptos Maestros: Mi Brújula de Aprendizaje
 Este proyecto fue un nivel Boss para mí. Aquí está el resumen de lo que tuve que dominar (y tú también puedes hacerlo):
